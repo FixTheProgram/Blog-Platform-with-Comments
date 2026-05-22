@@ -1,0 +1,48 @@
+# ==========================================
+# Root-Level Unified Gitignore
+# ==========================================
+
+# ------------------------------------------
+# 1. Backend Specifics (backend-blog/)
+# ------------------------------------------
+backend-blog/target/
+backend-blog/*.class
+backend-blog/*.log
+
+# ------------------------------------------
+# 2. Frontend Specifics (frontend-blog/)
+# ------------------------------------------
+frontend-blog/node_modules/
+frontend-blog/dist/
+frontend-blog/build/
+frontend-blog/.env
+frontend-blog/.env.*.local
+frontend-blog/npm-debug.log*
+frontend-blog/yarn-debug.log*
+frontend-blog/yarn-error.log*
+
+# ------------------------------------------
+# 3. Global IDEs & Text Editors Metadata
+# ------------------------------------------
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.factorypath
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# ------------------------------------------
+# 4. System Operational Noise
+# ------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
